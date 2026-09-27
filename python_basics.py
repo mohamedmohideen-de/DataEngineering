@@ -13,3 +13,5 @@ bonus = 5000
 total = salary + bonus
 
 print("Total:", total)
+
+print("Running Python from PyCharm")
